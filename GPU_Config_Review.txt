@@ -1,0 +1,105 @@
+{
+  "Config Path": "/Volumes/EFI/EFI/OC/config.plist",
+  "DeviceProperties": {
+    "Add": {
+      "PciRoot(0x0)/Pci(0x1c,0x0)/Pci(0x0,0x0)": {
+        "built-in": "01"
+      },
+      "PciRoot(0x0)/Pci(0x1f,0x3)": {
+        "built-in": "01",
+        "layout-id": "59000000"
+      },
+      "PciRoot(0x0)/Pci(0x2,0x0)": {
+        "AAPL,ig-platform-id": "07009b3e",
+        "AAPL,slot-name": "Internal@0,2,0",
+        "device-id": "9b3e0000",
+        "device_type": "VGA compatible controller",
+        "disable-external-gpu": "01000000",
+        "framebuffer-patch-enable": "01000000",
+        "hda-gfx": "onboard-1",
+        "model": "Intel UHD Graphics 630",
+        "framebuffer-con0-busid": "01000000",
+        "framebuffer-con0-enable": "01000000",
+        "framebuffer-con0-pipe": "12000000",
+        "framebuffer-con0-type": "00080000",
+        "framebuffer-con1-busid": "02000000",
+        "framebuffer-con1-enable": "01000000",
+        "framebuffer-con1-pipe": "12000000",
+        "framebuffer-con2-busid": "00000000",
+        "framebuffer-con2-enable": "01000000",
+        "framebuffer-con2-index": "ffffffff",
+        "framebuffer-con2-pipe": "12000000",
+        "framebuffer-con2-type": "01000000"
+      }
+    },
+    "Delete": {}
+  },
+  "Boot Arguments": "-v keepsyms=1 debug=0x100 igfxonln=1 -igfxmlr shikigva=60 alcid=66 -igfxmpc",
+  "Kernel Kexts": [
+    {
+      "BundlePath": "Lilu.kext",
+      "Enabled": true,
+      "MinKernel": "",
+      "MaxKernel": ""
+    },
+    {
+      "BundlePath": "AppleALC.kext",
+      "Enabled": true,
+      "MinKernel": "",
+      "MaxKernel": ""
+    },
+    {
+      "BundlePath": "WhateverGreen.kext",
+      "Enabled": true,
+      "MinKernel": "",
+      "MaxKernel": ""
+    }
+  ],
+  "ACPI": [
+    {
+      "Comment": "SSDT-SBUS.aml",
+      "Enabled": true,
+      "Path": "SSDT-SBUS.aml"
+    },
+    {
+      "Comment": "SSDT-Disable_Network_RP08.aml",
+      "Enabled": true,
+      "Path": "SSDT-Disable_Network_RP08.aml"
+    },
+    {
+      "Comment": "SSDT-EC.aml",
+      "Enabled": true,
+      "Path": "SSDT-EC.aml"
+    },
+    {
+      "Comment": "SSDT-MCHC.aml",
+      "Enabled": true,
+      "Path": "SSDT-MCHC.aml"
+    },
+    {
+      "Comment": "SSDT-PMC.aml",
+      "Enabled": true,
+      "Path": "SSDT-PMC.aml"
+    },
+    {
+      "Comment": "SSDT-PLUG.aml",
+      "Enabled": true,
+      "Path": "SSDT-PLUG.aml"
+    },
+    {
+      "Comment": "SSDT-RTCAWAC.aml",
+      "Enabled": true,
+      "Path": "SSDT-RTCAWAC.aml"
+    },
+    {
+      "Comment": "SSDT-USBX.aml",
+      "Enabled": true,
+      "Path": "SSDT-USBX.aml"
+    },
+    {
+      "Comment": "HPET",
+      "Enabled": true,
+      "Path": "SSDT-HPET.aml"
+    }
+  ]
+}
