@@ -1,0 +1,777 @@
+==============================================
+DP FINAL TARGETED CHECK
+2026年12月10日 星期四 08时33分29秒 PST
+==============================================
+
+========== 1. COREGRAPHICS DISPLAY MODES ==========
+Enumeration result: CGError
+Display count: 1
+Display list result: CGError
+
+Display ID: 1491913473
+Current resolution: 1280 x 720
+Available modes: 67
+6720x3780 @ 60.00001525878906 Hz
+6720x3780 @ 30.000015258789062 Hz
+6400x3600 @ 60.00001525878906 Hz
+6400x3600 @ 30.000015258789062 Hz
+6016x3384 @ 60.00001525878906 Hz
+6016x3384 @ 30.000015258789062 Hz
+5120x2880 @ 60.00001525878906 Hz
+5120x2880 @ 30.000015258789062 Hz
+4608x2592 @ 60.00001525878906 Hz
+4608x2592 @ 30.000015258789062 Hz
+4096x2304 @ 60.00001525878906 Hz
+4096x2304 @ 30.000015258789062 Hz
+3840x2160 @ 60.00001525878906 Hz
+3840x2160 @ 30.000015258789062 Hz
+3200x1800 @ 60.00001525878906 Hz
+3200x1800 @ 30.000015258789062 Hz
+3008x1692 @ 60.00001525878906 Hz
+3008x1692 @ 30.000015258789062 Hz
+2560x1440 @ 59.875030517578125 Hz
+2304x1296 @ 60.00001525878906 Hz
+2304x1296 @ 30.000015258789062 Hz
+1920x1080 @ 60.00001525878906 Hz
+1920x1080 @ 60.00001525878906 Hz
+1920x1080 @ 30.000015258789062 Hz
+1680x944 @ 60.00001525878906 Hz
+1680x944 @ 30.000015258789062 Hz
+1600x1200 @ 60.00001525878906 Hz
+1600x1200 @ 30.000015258789062 Hz
+1600x900 @ 60.00001525878906 Hz
+1600x900 @ 30.000015258789062 Hz
+1440x810 @ 60.00001525878906 Hz
+1440x810 @ 30.000015258789062 Hz
+1344x1008 @ 60.00001525878906 Hz
+1344x1008 @ 30.000015258789062 Hz
+1344x756 @ 60.00001525878906 Hz
+1344x756 @ 30.000015258789062 Hz
+1280x1024 @ 75.00001525878906 Hz
+1280x1024 @ 60.00001525878906 Hz
+1280x960 @ 60.00001525878906 Hz
+1280x960 @ 30.000015258789062 Hz
+1280x720 @ 60.00001525878906 Hz
+1280x720 @ 60.00001525878906 Hz
+1280x720 @ 50.00001525878906 Hz
+1280x720 @ 30.000015258789062 Hz
+1152x648 @ 60.00001525878906 Hz
+1152x648 @ 30.000015258789062 Hz
+1024x768 @ 75.00001525878906 Hz
+1024x768 @ 70.00001525878906 Hz
+1024x768 @ 60.00001525878906 Hz
+1024x768 @ 30.000015258789062 Hz
+1024x576 @ 60.00001525878906 Hz
+1024x576 @ 30.000015258789062 Hz
+800x600 @ 75.00001525878906 Hz
+800x600 @ 72.12501525878906 Hz
+800x600 @ 60.25001525878906 Hz
+800x600 @ 60.00001525878906 Hz
+800x600 @ 56.25001525878906 Hz
+800x600 @ 30.000015258789062 Hz
+720x576 @ 50.00001525878906 Hz
+720x480 @ 59.875030517578125 Hz
+640x480 @ 75.00001525878906 Hz
+640x480 @ 72.75003051757812 Hz
+640x480 @ 66.62501525878906 Hz
+640x480 @ 60.00001525878906 Hz
+640x480 @ 59.875030517578125 Hz
+640x480 @ 59.875030517578125 Hz
+640x480 @ 30.000015258789062 Hz
+
+========== 2. DP LINK REGISTRY ==========
+    | |   | | |   "IOProbeScore" = 80005
+    | |   | | |   "FBCControl" = {"Compression"=1}
+    | |   | | |   "FBMemControl" = 11
+    | |   | | |   "IOSourceVersion" = "0.0.0.0.0"
+    | |   | | |   "FeatureControl" = {"SpreadON"=1,"EDPDownSpreadDisable"=0,"YTiling"=1,"ResourceSetSupport"=1,"SupportDynamicCDClk"=1,"Enable8K"=1,"RenderStandby"=1,"TTNFBuffDistribution"=1,"EnablePlaneRotation"=1,"VBLWatchdogFeatureEnable"=1,"GFMPPFM"=2,"GPUInterruptHandling"=1,"IgnorePanelTimings"=0,"ASRDisable"=0,"GammaTestMode"=0,"CoarsePowerGatingSelect"=4,"EnableTconScaler"=1,"RotationSupportForMultiLink"=1,"EdramSWModeInED"=1,"FastDisplayDetectDisable"=0,"RCxEIModeEnable"=1,"OptimizeForTTNFAftersec"=30,"SetRC6Voltage"=0,"transcapenable"=1,"SupportPSRwithExternalDisplay"=1,"DPDownSpreadDisable"=0,"NV12Enable"=1,"UseProgrammedCoefficients"=0,"DPM"=1,"CachedEDIDDisable"=0,"DisableInternalPanel"=0,"Gamma"=1,"IPCEnable"=1,"DisableHigherWMLevels"=0,"DynamicRingTables"=0,"DisableApertureAccess"=0,"PPPM"=1,"EnableDeepDisplay"=1,"ForceAccelBacked"=0,"GammaAdjustDisable"=0,"PowerStates"=1,"MaximumSelfRefreshLevel"=3}
+    | |   | | |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleIntelCFLGraphicsFramebuffer"
+    | |   | | |   "IOPCIPrimaryMatch" = "0x3E9B8086 0x3EA58086 0x3EA68086 0x3E928086 0x3E918086 0x3E988086 0x9BC88086 0x9BC58086 0x9BC48086"
+    | |   | | |   "VRAM,totalMB" = <0006000000000000>
+    | |   | | |   "Debug" = {"LogEnable"=Yes,"LogHeader"={"Module"=Yes,"Tag"=Yes,"File"=No,"StackLevel"=No,"Stamp"=No,"ThreadId"=No,"Line"=No,"Function"=Yes,"LogLevel"=Yes},"LogLevel"={"POWER"=31,"DISPLAY"=31,"DIAGS"=31,"DEFAULT"=31,"AUX"=7,"PANEL"=7,"TRANSACTION"=7,"HDCP"=7,"LINK_TRAINING"=31,"PLANE"=7,"SYSCTL"=7,"SCALER"=7,"METRICS"=31,"DIAGNOSTICS"=31},"LogListener"={"Printf"={}}}
+    | |   | | |   "CFBundleIdentifier" = "com.apple.driver.AppleIntelCFLGraphicsFramebuffer"
+    | |   | | |   "IOMatchCategory" = "IOFramebuffer"
+    | |   | | |   "PMTControl" = {"DisplayEngineCounting"=0}
+    | |   | | |   "NumFrameBuffer" = <03>
+    | |   | | |   "IOReportLegend" = ({"IOReportChannels"=((5391152,6442450945,"RC0"),(5391153,6442450945,"RC1"),(5391158,6442450945,"RC6")),"IOReportGroupName"="GPU C-States","IOReportChannelInfo"={"IOReportChannelUnit"=72058100844068864}},{"IOReportChannels"=((1347438157,8590065666,"PPFM State")),"IOReportGroupName"="Display","IOReportChannelInfo"={"IOReportChannelUnit"=72058100844068865}})
+    | |   | | |   "IOPCIClassMatch" = "0x03000000&0xff000000"
+    | |   | | | }
+    | |   | | | 
+    | |   | | +-o IntelFBClientControl  <class IntelFBClientControl, id 0x10000043c, registered, matched, active, busy 0 (23 ms), retain 11>
+    | |   | | | | {
+    | |   | | | |   "IOUserClientClass" = "AppleGraphicsDeviceControlClient"
+    | |   | | | | }
+    | |   | | | | 
+    | |   | | | +-o AppleGraphicsDeviceControlClient  <class AppleGraphicsDeviceControlClient, id 0x100000525, !registered, !matched, active, busy 0, retain 5>
+    | |   | | | |   {
+--
+    | |   | |   "IOPCIMSIMode" = Yes
+    | |   | |   "assigned-addresses" = <10fb00827f00000000001191000000000040000020fb00827f000000000000910000000000001000>
+    | |   | |   "vendor-id" = <86800000>
+    | |   | |   "class-code" = <00030400>
+    | |   | |   "subsystem-vendor-id" = <28100000>
+    | |   | |   "IOPCIExpressLinkCapabilities" = 0
+    | |   | |   "hda-gfx" = <"onboard-1">
+    | |   | |   "IOName" = "pci8086,a348"
+    | |   | |   "DigitalAudioCapabilities" = {"DisplayPort"=1,"HDMI"=1}
+    | |   | |   "IOPCIUseDeviceMapper" = Yes
+    | |   | |   "pcidebug" = "0:31:3"
+    | |   | |   "layout-id" = <07000000>
+    | |   | |   "IOServiceDEXTEntitlements" = (("com.apple.developer.driverkit.transport.pci"))
+    | |   | |   "IOInterruptControllers" = ("io-apic-0","IOPCIMessagedInterruptController")
+    | |   | |   "built-in" = <00>
+    | |   | |   "IOBusyInterest" = "IOCommand is not serializable"
+    | |   | |   "IOPowerManagement" = {"ChildrenPowerState"=2,"CurrentPowerState"=2,"CapabilityFlags"=258,"ChildProxyPowerState"=2,"MaxPowerState"=3}
+    | |   | |   "alc-layout-id" = <42000000>
+    | |   | |   "IOPCIResourced" = Yes
+    | |   | |   "acpi-pmcap-offset" = 80
+    | |   | |   "name" = <"pci8086,a348">
+    | |   | |   "subsystem-id" = <30090000>
+    | |   | |   "IODeviceMemory" = (({"address"=547894657024,"length"=16384}),({"address"=547893542912,"length"=1048576}))
+    | |   | |   "PinConfigurations" = <0000004010011790f0111141f011114140108b02f01111412010010129c05440f011114130102b02e0005628>
+--
+    | |   |   |   "CodecList" = ({"RevisionID"=1048578,"VendorProductID"=283902549},{"RevisionID"=1048576,"VendorProductID"=18446744071570860043})
+    | |   |   |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHDAController"
+    | |   |   |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |   "CFBundleIdentifier" = "com.apple.driver.AppleHDAController"
+    | |   |   |   "DPAlwaysDisplayRouting" = (3,33,35,88)
+    | |   |   |   "DPAudioDeviceExclusion" = ({"ManufacturerID"=1552,"ProductID"=10130})
+    | |   |   |   "OutputLowPower" = Yes
+    | |   |   |   "CodecAddressFilterArray" = ({"CodecAddressMask"=<01000000>,"PCIVendorDeviceID"=282987200,"LayoutID"=16392},{"CodecAddressMask"=<01000000>,"PCIVendorDeviceID"=282987200,"LayoutID"=0},{"CodecAddressMask"=<09000000>,"PCIVendorDeviceID"=282987200,"LayoutID"=65},{"CodecAddressMask"=<01000000>,"PCIVendorDeviceID"=282987200,"LayoutID"=73})
+    | |   |   |   "DigitalAudioCapabilities" = {"DisplayPort"=1,"HDMI"=1}
+    | |   |   |   "HwFactoryPrefixTranslation" = ({"LayoutID"=78,"SourceDID"=43584,"StandInDID"=43568,"VID"=4098},{"LayoutID"=78,"SourceDID"=43576,"StandInDID"=43568,"VID"=4098},{"LayoutID"=79,"SourceDID"=43584,"StandInDID"=43568,"VID"=4098},{"LayoutID"=79,"SourceDID"=43576,"StandInDID"=43568,"VID"=4098})
+    | |   |   |   "IOPCIClassMatch" = "0x04010000&0xFFFD0000"
+    | |   |   | }
+    | |   |   | 
+    | |   |   +-o IOHDACodecDevice@1F,3,0  <class IOHDACodecDevice, id 0x10000043d, registered, matched, active, busy 0 (186 ms), retain 7>
+    | |   |   | | {
+    | |   |   | |   "IOHDACodecVendorID" = 283902549
+    | |   |   | |   "IOHDACodecRevisionID" = 1048578
+    | |   |   | |   "IOHDACodecAddress" = 0
+    | |   |   | | }
+    | |   |   | | 
+    | |   |   | +-o IOHDACodecDriver  <class IOHDACodecDriver, id 0x100000443, !registered, !matched, active, busy 0 (180 ms), retain 5>
+    | |   |   |   | {
+    | |   |   |   |   "IOProbeScore" = 0
+    | |   |   |   |   "CFBundleIdentifier" = "com.apple.iokit.IOHDAFamily"
+--
+    | |   |   |         |   "IOAudioDeviceTransportType" = 1651274862
+    | |   |   |         |   "IOProbeScore" = 0
+    | |   |   |         |   "SystemSpecificSampleOffsetPad" = ({"SampleOffsetPad"=260,"LayoutID"=8})
+    | |   |   |         |   "IOAudioPowerState" = 2
+    | |   |   |         |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHDA"
+    | |   |   |         |   "IOAudioDeviceLocalizedBundle" = "AppleHDA.kext"
+    | |   |   |         |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |   |         |   "CFBundleIdentifier" = "com.apple.driver.AppleHDA"
+    | |   |   |         |   "MultiDisplayPorts" = (32,35,66)
+    | |   |   |         |   "PeriodicTasks" = Yes
+    | |   |   |         |   "PowerProfile" = {"PowerIdentity"="Built-in Audio","MaximumPowerLimit"=0,"IdlePowerLevel"=0,"CurrentPowerLevel"=0}
+    | |   |   |         |   "IOAudioDeviceCanBeDefaults" = 7
+    | |   |   |         |   "SampleOffsetPad" = 0
+    | |   |   |         |   "IOPMUnattendedWakePowerState" = 0
+    | |   |   |         | }
+    | |   |   |         | 
+    | |   |   |         +-o AppleHDAEngineInput@1F,3,0,1,0  <class AppleHDAEngineInput, id 0x1000004ee, registered, matched, active, busy 0 (1 ms), retain 32>
+    | |   |   |         | | {
+    | |   |   |         | |   "IOAudioEngineGlobalUniqueIDLegacy" = "AppleHDAEngineInput:2"
+    | |   |   |         | |   "IOAudioEngineCoreAudioPlugIn" = "AppleHDA.kext/Contents/PlugIns/AppleHDAHALPlugIn.bundle"
+    | |   |   |         | |   "IOAudioEngineInputSampleOffset" = 60
+    | |   |   |         | |   "IOAudioEngineDeviceDescription" = {"num-internal-mics"=0,"driver digital input gain"=0,"layout-id"=7,"post-processing input gain"=0,"VP-pregain"=0}
+    | |   |   |         | |   "IOGeneralInterest" = "IOCommand is not serializable"
+    | |   |   |         | |   "IOAudioEngineState" = 0
+--
+    | |   |   |                 "IOUserClientCreator" = "pid 346, systemsoundserve"
+    | |   |   |                 "IOUserClientDefaultLocking" = Yes
+    | |   |   |               }
+    | |   |   |               
+    | |   |   +-o IOHDACodecDevice@1F,3,2  <class IOHDACodecDevice, id 0x10000043e, registered, matched, active, busy 0 (1452 ms), retain 7>
+    | |   |     | {
+    | |   |     |   "IOHDACodecAddress" = 2
+    | |   |     |   "IOHDACodecVendorID" = 18446744071570860043
+    | |   |     |   "DigitalAudioCapabilities" = {"DisplayPort"=1,"HDMI"=1}
+    | |   |     |   "IOHDACodecRevisionID" = 1048576
+    | |   |     | }
+    | |   |     | 
+    | |   |     +-o IOHDACodecDriver  <class IOHDACodecDriver, id 0x100000446, !registered, !matched, active, busy 0 (1446 ms), retain 5>
+    | |   |       | {
+    | |   |       |   "IOProbeScore" = 0
+    | |   |       |   "CFBundleIdentifier" = "com.apple.iokit.IOHDAFamily"
+    | |   |       |   "IOProviderClass" = "IOHDACodecDevice"
+    | |   |       |   "IOClass" = "IOHDACodecDriver"
+    | |   |       |   "IOPersonalityPublisher" = "com.apple.iokit.IOHDAFamily"
+    | |   |       |   "CFBundleIdentifierKernel" = "com.apple.iokit.IOHDAFamily"
+    | |   |       |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |       |   "DigitalAudioCapabilities" = {"DisplayPort"=1,"HDMI"=1}
+    | |   |       | }
+    | |   |       | 
+    | |   |       +-o IOHDACodecFunction@1F,3,2,1  <class IOHDACodecFunction, id 0x100000451, registered, matched, active, busy 0 (1446 ms), retain 7>
+    | |   |         | {
+    | |   |         |   "IOHDACodecFunctionGroupType" = 1
+    | |   |         |   "IOHDACodecFunctionSubsystemID" = 18446744071570850049
+    | |   |         | }
+    | |   |         | 
+    | |   |         +-o AppleHDACodecGeneric  <class AppleHDACodecGeneric, id 0x100000484, registered, matched, active, busy 0 (1353 ms), retain 6>
+    | |   |           | {
+    | |   |           |   "IOClass" = "AppleHDACodecGeneric"
+    | |   |           |   "CFBundleIdentifier" = "com.apple.driver.AppleHDA"
+    | |   |           |   "IOProviderClass" = "IOHDACodecFunction"
+    | |   |           |   "vendorcodecID" = 18446744071570860043
+    | |   |           |   "alc-pinconfig-status" = Yes
+--
+    | |   |             |   "IOProbeScore" = 1
+    | |   |             |   "SystemSpecificSampleOffsetPad" = ({"SampleOffsetPad"=260,"LayoutID"=8})
+    | |   |             |   "IOPropertyMatch" = {"HDMIDPAudioCapabilities"=Yes}
+    | |   |             |   "IOAudioPowerState" = 0
+    | |   |             |   "CFBundleIdentifierKernel" = "com.apple.driver.AppleHDA"
+    | |   |             |   "IOAudioDeviceLocalizedBundle" = "AppleHDA.kext"
+    | |   |             |   "IOMatchCategory" = "IODefaultMatchCategory"
+    | |   |             |   "CFBundleIdentifier" = "com.apple.driver.AppleHDA"
+    | |   |             |   "MultiDisplayPorts" = (32,35,66)
+    | |   |             |   "PeriodicTasks" = No
+    | |   |             |   "PowerProfile" = {"PowerIdentity"="Built-in Audio","MaximumPowerLimit"=0,"IdlePowerLevel"=0,"CurrentPowerLevel"=0}
+    | |   |             |   "IOAudioDeviceCanBeDefaults" = 7
+    | |   |             |   "SampleOffsetPad" = 0
+    | |   |             |   "IOPMUnattendedWakePowerState" = 0
+    | |   |             | }
+    | |   |             | 
+    | |   |             +-o AppleHDAEngineOutputDP@1F,3,2,1,1  <class AppleHDAEngineOutputDP, id 0x10000053e, registered, matched, active, busy 0 (1 ms), retain 25>
+    | |   |               | {
+    | |   |               |   "IOAudioEngineFlavor" = 1
+    | |   |               |   "IOAudioEngineOutputSampleLatency" = 5
+    | |   |               |   "IOAudioEngineInputSampleLatency" = 0
+    | |   |               |   "IOAudioDeviceTransportType" = 1685090932
+    | |   |               |   "IOAudioEngineDescription" = "DevShortNameDP"
+    | |   |               |   "IOAudioEngineSampleOffset" = 48
+
+========== 3. DP LINK TRAINING LOGS ==========
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20248 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractiveNonFocal invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractiveNonFocal" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-72 target:[xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406:406] explanation:"backgroundApp:406" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20249 legRes:0 doms:com.apple.launchservicesd:RoleNonUserInteractive invOnConds:(null)> processState:<RBProcessState| role:NonUserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleNonUserInteractive" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-61 target:[osservice<com.apple.WindowManager.agent(501)>:366] explanation:"uielement:366" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 385 name:osservice<com.apple.FileCoordination> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBAssertion| identifier:171-387-75 target:[osservice<com.apple.wallpaper.agent(501)>:387] explanation:"Wallpaper Agent Runtime" active originator:[osservice<com.apple.wallpaper.agent(501)>:387] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dreldom prevSus runningReason:20208 legRes:0 doms:com.apple.underlying:UnderlyingForegroundApp invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.underlying" name:"UnderlyingForegroundApp" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 415 name:xpcservice<com.apple.extensionkitservice([osservice<com.apple.wallpaper.agent(501)>:387])(501)>{vt hash: 0}:415 entitlements:<RBEntitlements| [
+			com.apple.runningboard.launch_extensions,
+			com.apple.runningboard.statecapture,
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.process-state,
+			com.apple.runningboard.launchprocess,
+			com.apple.runningboard.extensionkit
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 387 name:osservice<com.apple.wallpaper.agent(501)> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.underlyingassertion
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-69 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-70 0>
+	]>><RBConnectionClient| 388 name:osservice<com.apple.fskit.fskit_agent(501)> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.terminateprocess
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 366 name:osservice<com.apple.WindowManager.agent(501)> entitlements:<RBEntitlements| [
+			com.apple.runningboard.windowmanager,
+			com.apple.runningboard.assertions.frontboard,
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-60 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-61 0>
+	]>><RBConnectionClient| 420 name:xpcservice<com.apple.wallpaper.extension.video([osservice<com.apple.wallpaper.agent(501)>:387])(501)>{vt hash: 27957940} entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBAssertion| identifier:171-387-85 target:[xpcservice<com.apple.wallpaper.extension.video([osservice<com.apple.wallpaper.agent(501)>:387])(501)>{vt hash: 27957940}:420] explanation:"Taking assertion for pid 420" active originator:[osservice<com.apple.wallpaper.agent(501)>:387] transientState:<RBAssertionTransientState| policies:[
+	
+	] tags:[
+	SupportsBackgroundAudio> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00suspdreldom prevSus runningReason:13 legRes:0 doms:com.apple.extensionkit:BackgroundAppExtension,com.apple.extensionkit:HandleMessage invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"BackgroundAppExtension" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"HandleMessage" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-70 target:[osservice<com.apple.wallpaper.agent(501)>:387] explanation:"uielement:387" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-74 target:[xpcservice<com.apple.quicklook.QuickLookUIService([osservice<com.apple.Finder(501)>:371])(501)>{vt hash: 0}:380:380] explanation:"viewBridge:380" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20251 legRes:0 doms:com.apple.launchservicesd:RoleViewBridge invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleViewBridge" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-166-66 target:[osservice<com.apple.WindowManager.agent(501)>:366] explanation:"AppDrawing" active originator:[osservice<com.apple.WindowServer(88)>:166] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom runningReason:0 legRes:0 doms:com.apple.appnap:AppDrawing invOnConds:(null)> processState:<RBProcessState| role:None> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]><RBAssertion| identifier:171-109-64 target:[osservice<com.apple.diskarbitrationd>:127] explanation:"App is holding power assertion" active originator:[osservice<com.apple.powerd>:109] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20244 legRes:0 doms:com.apple.appnap:PowerAssertion invOnConds:(null)> processState:<RBProcessState| role:Background> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PowerAssertion" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]><RBAssertion| identifier:171-366-65 target:[osservice<com.apple.WindowManager.agent(501)>:366] explanation:"Assertion that Window Manager is running" active originator:[osservice<com.apple.WindowManager.agent(501)>:366] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dreldom prevSus runningReason:20255 legRes:0 doms:com.apple.windowmanager:Running invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.windowmanager" name:"Running" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 377 name:osservice<com.apple.pluginkit.pkd(501)> entitlements:<RBEntitlements| [
+			com.apple.runningboard.launch_extensions,
+			com.apple.runningboard.statecapture,
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.process-state,
+			com.apple.runningboard.launchprocess
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 369 name:osservice<com.apple.controlcenter(501)> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-58 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-59 0>
+	]>><RBProcessMonitorObserver| qos:17 qos:<RBSProcessStateDescriptor| values:1> configs:{
+		1="M385-1"
+	}><RBAssertion| identifier:171-138-78 target:[osservice<com.apple.CoreLocationAgent(501)>:393] explanation:"uielement:393" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]>
+2026-12-10 07:46:12.441 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.442 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.442 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.444 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.444 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.445 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.445 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.446 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:12.446 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:13.157 Df kernelmanager_helper[302:90b] loading existing auxiliary collection contents from stashed instructions
+2026-12-10 07:46:13.158 Df kernelmanager_helper[302:90b] did not load any extensions from stashed instructions: Could not find: Could not find plist /private/var/db/KernelExtensionManagement/AuxKC/CurrentAuxKC/com.apple.kcgen.instructions.plist
+2026-12-10 07:46:13.159 Df kernelmanager_helper[302:90b] loaded collection: auxiliary kext collection at /Library/KernelCollections/AuxiliaryKernelExtensions.kc
+2026-12-10 07:46:13.279 A  NotificationCenter[438:bd9] (DoNotDisturb) com.apple.donotdisturb.DNDAuxiliaryStateService.setScreenIsShared:screenIsMirrored:
+2026-12-10 07:46:13.279 Df NotificationCenter[438:bd9] [com.apple.donotdisturb:AuxiliaryState] [com.apple.private.nc.dnd:417CBE7C-1D4B-4D7C-98E7-06D7182F9742] Set auxiliary state; isScreenShared=0 isScreenMirrored=0
+2026-12-10 07:46:13.481 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:13.513 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:13.798 Df useractivityd[489:cdd] [com.apple.xpc:connection] [0x7fd3d490adc0] activating connection: mach=true listener=true peer=false name=com.apple.coreservices.uasharedpasteboardaux.xpc
+2026-12-10 07:46:15.413 Df CommCenter[506:e98] [com.apple.CommCenter:DATA.ServiceController] #I No change in CDMA Aux Info readiness
+2026-12-10 07:46:16.612 Df kernelmanager_helper[302:90b] finding bundles in repositories: 
+	/Library/Extensions
+	/Library/Apple/System/Library/Extensions
+	/AppleInternal/Library/Extensions
+	/System/AppleInternal/Library/AuxiliaryExtensions
+	/System/AppleInternal/Diagnostics/AuxiliaryExtensions
+	/System/Library/AuxiliaryExtensions
+	/System/Library/DriverExtensions
+	/Library/SystemExtensions
+2026-12-10 07:46:17.012 Sd runningboardd[171:0] (387208AD-3B3E-3EE7-861A-C84FDBA53297) RBSStateCaptureSet Segment 4
+<RBAssertion| identifier:171-418-86 target:[xpcservice<com.apple.inputmethod.SCIM([osservice<com.apple.imklaunchagent(501)>:375])(501)>{vt hash: 0}:418] explanation:"AppNap adapter assertion" active originator:[xpcservice<com.apple.inputmethod.SCIM([osservice<com.apple.imklaunchagent(501)>:375])(501)>{vt hash: 0}:418] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20243 legRes:0 doms:com.apple.appnap:Enable,com.apple.appnap:Inactive,com.apple.appnap:PreventDiskThrottle,com.apple.appnap:PreventSuppressedCPU,com.apple.appnap:PreventLowPriorirtyCPU,com.apple.appnap:PreventBackgroundSockets,com.apple.appnap:PreventTimerThrottleTier0 invOnConds:(null)> processState:<RBProcessState| role:Background> suspended: attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Inactive" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventDiskThrottle" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventSuppressedCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventLowPriorirtyCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventBackgroundSockets" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTimerThrottleTier0" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-380-76 target:[xpcservice<com.apple.quicklook.QuickLookUIService([osservice<com.apple.Finder(501)>:371])(501)>{vt hash: 0}:380:380] explanation:"AppNap adapter assertion" active originator:[xpcservice<com.apple.quicklook.QuickLookUIService([osservice<com.apple.Finder(501)>:371])(501)>{vt hash: 0}:380:380] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20243 legRes:0 doms:com.apple.appnap:Enable,com.apple.appnap:Inactive,com.apple.appnap:PreventDiskThrottle,com.apple.appnap:PreventSuppressedCPU,com.apple.appnap:PreventLowPriorirtyCPU,com.apple.appnap:PreventBackgroundSockets,com.apple.appnap:PreventTimerThrottleTier0 invOnConds:(null)> processState:<RBProcessState| role:Background> suspended: attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Inactive" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventDiskThrottle" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventSuppressedCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventLowPriorirtyCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventBackgroundSockets" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTimerThrottleTier0" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-63 target:[osservice<com.apple.Dock.agent(501)>:368] explanation:"uielement:368" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 380 name:xpcservice<com.apple.quicklook.QuickLookUIService([osservice<com.apple.Finder(501)>:371])(501)>{vt hash: 0}:380 entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-74 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-73 0>
+	]>><RBAssertion| identifier:171-375-87 target:[xpcservice<com.apple.inputmethod.SCIM([osservice<com.apple.imklaunchagent(501)>:375])(501)>{vt hash: 0}:418] explanation:"com.apple.extension.session" active originator:[osservice<com.apple.imklaunchagent(501)>:375] transientState:<RBAssertionTransientState| policies:[
+	LaunchTAL=InvalidateAndTerminateProcess
+	NonUserInteractive=InvalidateAndTerminateProcess
+	Background=InvalidateAndTerminateProcess
+	
+	] tags:[
+	Extension> intransientState:<RBAssertionIntransientState| strt:Fixed end:WarnOnly nvld:0.00 warn:0.00suspdrel prevSus runningReason:0 legRes:13 doms:(null) invOnConds:{
+    therm = 850;
+}> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSLegacyAttribute| requestedReason:ViewService reason:Extension flags:( AllowIdleSleep PreventTaskSuspend PreventTaskThrottleDown WantsForegroundResourcePriority )>,
+	<RBSAcquisitionCompletionAttribute| policy:AfterValidation>
+	]><RBAssertion| identifier:171-138-68 target:[osservice<com.apple.Finder(501)>:371] explanation:"foregroundApp:371" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20248 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractiveNonFocal invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractiveNonFocal" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-72 target:[xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406:406] explanation:"backgroundApp:406" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20249 legRes:0 doms:com.apple.launchservicesd:RoleNonUserInteractive invOnConds:(null)> processState:<RBProcessState| role:NonUserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleNonUserInteractive" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-61 target:[osservice<com.apple.WindowManager.agent(501)>:366] explanation:"uielement:366" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 385 name:osservice<com.apple.FileCoordination> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBAssertion| identifier:171-387-75 target:[osservice<com.apple.wallpaper.agent(501)>:387] explanation:"Wallpaper Agent Runtime" active originator:[osservice<com.apple.wallpaper.agent(501)>:387] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dreldom prevSus runningReason:20208 legRes:0 doms:com.apple.underlying:UnderlyingForegroundApp invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.underlying" name:"UnderlyingForegroundApp" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 415 name:xpcservice<com.apple.extensionkitservice([osservice<com.apple.wallpaper.agent(501)>:387])(501)>{vt hash: 0}:415 entitlements:<RBEntitlements| [
+			com.apple.runningboard.launch_extensions,
+			com.apple.runningboard.statecapture,
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.process-state,
+			com.apple.runningboard.launchprocess,
+			com.apple.runningboard.extensionkit
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 387 name:osservice<com.apple.wallpaper.agent(501)> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.underlyingassertion
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-69 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-70 0>
+	] queuedLostInheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-69 0>
+	]>><RBConnectionClient| 388 name:osservice<com.apple.fskit.fskit_agent(501)> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.terminateprocess
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 366 name:osservice<com.apple.WindowManager.agent(501)> entitlements:<RBEntitlements| [
+			com.apple.runningboard.windowmanager,
+			com.apple.runningboard.assertions.frontboard,
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-60 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-61 0>
+	]>><RBConnectionClient| 420 name:xpcservice<com.apple.wallpaper.extension.video([osservice<com.apple.wallpaper.agent(501)>:387])(501)>{vt hash: 27957940} entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBAssertion| identifier:171-387-85 target:[xpcservice<com.apple.wallpaper.extension.video([osservice<com.apple.wallpaper.agent(501)>:387])(501)>{vt hash: 27957940}:420] explanation:"Taking assertion for pid 420" active originator:[osservice<com.apple.wallpaper.agent(501)>:387] transientState:<RBAssertionTransientState| policies:[
+	
+	] tags:[
+	SupportsBackgroundAudio> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00suspdreldom prevSus runningReason:13 legRes:0 doms:com.apple.extensionkit:BackgroundAppExtension,com.apple.extensionkit:HandleMessage invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"BackgroundAppExtension" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"HandleMessage" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-70 target:[osservice<com.apple.wallpaper.agent(501)>:387] explanation:"uielement:387" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-138-74 target:[xpcservice<com.apple.quicklook.QuickLookUIService([osservice<com.apple.Finder(501)>:371])(501)>{vt hash: 0}:380:380] explanation:"viewBridge:380" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20251 legRes:0 doms:com.apple.launchservicesd:RoleViewBridge invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveNonFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleViewBridge" sourceEnvironment:"(null)">
+	]><RBAssertion| identifier:171-166-66 target:[osservice<com.apple.WindowManager.agent(501)>:366] explanation:"AppDrawing" active originator:[osservice<com.apple.WindowServer(88)>:166] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom runningReason:0 legRes:0 doms:com.apple.appnap:AppDrawing invOnConds:(null)> processState:<RBProcessState| role:None> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]><RBAssertion| identifier:171-109-64 target:[osservice<com.apple.diskarbitrationd>:127] explanation:"App is holding power assertion" active originator:[osservice<com.apple.powerd>:109] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20244 legRes:0 doms:com.apple.appnap:PowerAssertion invOnConds:(null)> processState:<RBProcessState| role:Background> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PowerAssertion" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]><RBAssertion| identifier:171-366-65 target:[osservice<com.apple.WindowManager.agent(501)>:366] explanation:"Assertion that Window Manager is running" active originator:[osservice<com.apple.WindowManager.agent(501)>:366] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dreldom prevSus runningReason:20255 legRes:0 doms:com.apple.windowmanager:Running invOnConds:(null)> processState:<RBProcessState| role:UserInteractiveFocal> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.windowmanager" name:"Running" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 377 name:osservice<com.apple.pluginkit.pkd(501)> entitlements:<RBEntitlements| [
+			com.apple.runningboard.launch_extensions,
+			com.apple.runningboard.statecapture,
+			com.apple.assertiond.app-state-monitor,
+			com.apple.runningboard.process-state,
+			com.apple.runningboard.launchprocess
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 369 name:osservice<com.apple.controlcenter(501)> entitlements:<RBEntitlements| [
+			com.apple.assertiond.app-state-monitor
+			]> inheritanceManager:<RBClientInheritanceManager|  inheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-58 0>,
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-59 0>
+	] queuedLostInheritances:[
+	<RBSInheritance| environment:(none) name:com.apple.launchservices.userfacing origID:171-138-58 0>
+	]>><RBProcessMonitorObserver| qos:17 qos:<RBSProcessStateDescriptor| values:1> configs:{
+		1="M385-1"
+	}><RBAssertion| identifier:171-138-78 target:[osservice<com.apple.CoreLocationAgent(501)>:393] explanation:"uielement:393" active originator:[osservice<com.apple.coreservices.launchservicesd>:138] transientState:<RBAssertionTransientState| policies:[
+	
+	]> intransientState:<RBAssertionIntransientState| strt:Unspecified end:WarnOnly nvld:0.00 warn:0.00dom prevSus runningReason:20246 legRes:0 doms:com.apple.launchservicesd:RoleUserInteractive invOnConds:(null)> processState:<RBProcessState| role:UserInteractive> suspended: attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractive" sourceEnvironment:"(null)">
+	]>
+2026-12-10 07:46:19.022 Df kernelmanager_helper[302:90b] loading existing auxiliary collection contents from stashed instructions
+2026-12-10 07:46:19.022 Df kernelmanager_helper[302:90b] did not load any extensions from stashed instructions: Could not find: Could not find plist /private/var/db/KernelExtensionManagement/AuxKC/CurrentAuxKC/com.apple.kcgen.instructions.plist
+2026-12-10 07:46:19.023 Df kernelmanager_helper[302:90b] loaded collection: auxiliary kext collection at /Library/KernelCollections/AuxiliaryKernelExtensions.kc
+2026-12-10 07:46:19.657 Df kernelmanager_helper[302:90b] finding bundles in repositories: 
+	/Library/Extensions
+	/Library/Apple/System/Library/Extensions
+	/AppleInternal/Library/Extensions
+	/System/AppleInternal/Library/AuxiliaryExtensions
+	/System/AppleInternal/Diagnostics/AuxiliaryExtensions
+	/System/Library/AuxiliaryExtensions
+	/System/Library/DriverExtensions
+	/Library/SystemExtensions
+2026-12-10 07:46:21.469 Df System Information[558:10e9] [com.apple.xpc:connection] [0x6000027905a0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:21.477 Df ViewBridgeAuxiliary[406:f2c] [com.apple.xpc:connection] [0x7fe2e7015d40] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[558].0x7fe2e7015d40
+2026-12-10 07:46:24.005 Df System Settings[583:11f9] [com.apple.xpc:connection] [0x6000012805a0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:24.014 Df ViewBridgeAuxiliary[406:a70] [com.apple.xpc:connection] [0x7fe2e7114760] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[583].0x7fe2e7114760
+2026-12-10 07:46:24.123 Df AppleIDSettings[585:1218] [com.apple.xpc:connection] [0x600000a78000] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:24.133 Df ViewBridgeAuxiliary[406:a8b] [com.apple.xpc:connection] [0x7fe2e670d3e0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[585].0x7fe2e670d3e0
+2026-12-10 07:46:24.219 Df GeneralSettings[586:1221] [com.apple.xpc:connection] [0x600002d680f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:24.223 Df ViewBridgeAuxiliary[406:a8b] [com.apple.xpc:connection] [0x7fe2e7219220] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[586].0x7fe2e7219220
+2026-12-10 07:46:24.236 Df AboutExtension[588:1226] [com.apple.xpc:connection] [0x6000023cc2d0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:24.242 Df ViewBridgeAuxiliary[406:a70] [com.apple.xpc:connection] [0x7fe2e7015780] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[588].0x7fe2e7015780
+2026-12-10 07:46:24.399 Df System Settings[583:11f9] [com.apple.xpc:connection] [0x600001288b40] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:24.400 Df ViewBridgeAuxiliary[406:a8b] [com.apple.xpc:connection] [0x7fe2e72180f0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[583].0x7fe2e72180f0
+2026-12-10 07:46:24.418 Df AboutExtension[588:1226] [com.apple.xpc:connection] [0x6000023c4870] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:24.418 Df ViewBridgeAuxiliary[406:a6f] [com.apple.xpc:connection] [0x7fe2e7116350] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[588].0x7fe2e7116350
+2026-12-10 07:46:25.393 Df HeadphoneSettingsExtension[597:128a] [com.apple.xpc:connection] [0x6000034cc0f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:25.397 Df ViewBridgeAuxiliary[406:a6f] [com.apple.xpc:connection] [0x7fe2e7015d40] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[597].0x7fe2e7015d40
+2026-12-10 07:46:25.483 Df FollowUpSettingsExtension[599:1297] [com.apple.xpc:connection] [0x6000001980f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:25.487 Df ViewBridgeAuxiliary[406:a6f] [com.apple.xpc:connection] [0x7fe2e71175d0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[599].0x7fe2e71175d0
+2026-12-10 07:46:25.508 Df VPN[600:129d] [com.apple.xpc:connection] [0x6000014243c0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:25.512 Df ViewBridgeAuxiliary[406:a8b] [com.apple.xpc:connection] [0x7fe2e670e930] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[600].0x7fe2e670e930
+2026-12-10 07:46:25.547 Df FamilySettings[601:12a3] [com.apple.xpc:connection] [0x60000312c1e0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:25.556 Df ViewBridgeAuxiliary[406:a8b] [com.apple.xpc:connection] [0x7fe2e7016730] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[601].0x7fe2e7016730
+2026-12-10 07:46:25.616 Df ClassroomSettings[602:12b0] [com.apple.xpc:connection] [0x6000020b01e0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:46:25.623 Df ViewBridgeAuxiliary[406:a6f] [com.apple.xpc:connection] [0x7fe2e7117150] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[602].0x7fe2e7117150
+2026-12-10 07:46:26.157 Df nsattributedstringagent[592:125f] [com.apple.WebKit:Process] 0x114002e00 - [PID=596] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.231 Df nsattributedstringagent[592:125f] [com.apple.WebKit:Process] 0x114002e00 - [PID=596] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.817 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.817 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.840 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.840 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.924 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.929 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.934 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.939 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.949 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.953 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.972 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.977 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.982 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:26.987 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:27.068 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:27.069 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:27.126 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:27.133 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:46:30.455 I  diagnostics_agent[463:1203] [com.apple.launchservices:cas] Removing cached information for app [ 0x0-0x10010]  "ViewBridgeAuxiliary", as its seed is different from that in shared memory ( 518 vs 520)
+2026-12-10 07:46:31.540 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.545 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.566 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.572 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.576 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.578 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.582 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.583 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.587 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.592 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.592 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.597 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.602 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.606 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.613 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.618 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.630 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.635 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.640 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.644 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.652 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.657 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.676 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.681 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.685 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:31.690 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:46:41.232 Df nsattributedstringagent[592:125f] [com.apple.WebKit:Process] 0x114002e00 - [PID=596] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-10 07:46:41.233 Df nsattributedstringagent[592:125f] [com.apple.WebKit:Process] 0x114002e00 - [PID=596] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-10 07:46:46.695 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-10 07:46:46.697 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x11300a010 - [PID=612] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-10 07:47:01.697 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=1)
+2026-12-10 07:47:01.697 Df nsattributedstringagent[606:12e9] [com.apple.WebKit:Process] 0x113002e00 - [PID=610] WebProcessProxy::canTerminateAuxiliaryProcess: returns true
+2026-12-10 07:47:47.956 Df launchd[1:1881] [user/277/com.apple.ViewBridgeAuxiliary:] draining messages from com.apple.ViewBridgeAuxiliary
+2026-12-10 07:49:43.459 Df UnmountAssistantAgent[725:1c01] [com.apple.xpc:connection] [0x7f95ea904790] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:49:43.459 Df ViewBridgeAuxiliary[406:199f] [com.apple.xpc:connection] [0x7fe2e70147f0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[725].0x7fe2e70147f0
+2026-12-10 07:49:45.599 Df nsattributedstringagent[728:1c6a] [com.apple.WebKit:Process] 0x113002e00 - [PID=731] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:49:45.681 Df nsattributedstringagent[728:1c6a] [com.apple.WebKit:Process] 0x113002e00 - [PID=731] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-10 07:50:33.789 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:50:33.794 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:50:33.794 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:50:39.655 Df TextEdit[757:2060] [com.apple.xpc:connection] [0x6000038580f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:50:39.656 Df ViewBridgeAuxiliary[406:1c25] [com.apple.xpc:connection] [0x7fe2e670e560] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[757].0x7fe2e670e560
+2026-12-10 07:50:40.013 Df TextEdit[757:2060] [com.apple.xpc:connection] [0x600003855680] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:50:40.013 Df ViewBridgeAuxiliary[406:1d6b] [com.apple.xpc:connection] [0x7fe2e670e560] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[757].0x7fe2e670e560
+2026-12-10 07:50:41.287 Df com.apple.appkit.xpc.openAndSavePanelService[763:20af] [com.apple.xpc:connection] [0x6000001801e0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:50:41.291 Df ViewBridgeAuxiliary[406:1d6b] [com.apple.xpc:connection] [0x7fe2e721a020] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[763].0x7fe2e721a020
+2026-12-10 07:50:41.477 Df QuickLookUIService[764:20c3] [com.apple.xpc:connection] [0x600002b34000] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:50:41.483 Df ViewBridgeAuxiliary[406:1d6b] [com.apple.xpc:connection] [0x7fe2e670cf20] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[764].0x7fe2e670cf20
+2026-12-10 07:50:49.090 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:50:51.218 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:51:09.271 A  NotificationCenter[438:219d] (DoNotDisturb) com.apple.donotdisturb.DNDAuxiliaryStateService.setScreenIsShared:screenIsMirrored:
+2026-12-10 07:51:09.271 Df NotificationCenter[438:219d] [com.apple.donotdisturb:AuxiliaryState] [com.apple.private.nc.dnd:22B6BCD4-F494-4798-887C-78BDBC4C75F6] Set auxiliary state; isScreenShared=0 isScreenMirrored=0
+2026-12-10 07:51:18.198 Df Terminal[786:2310] [com.apple.xpc:connection] [0x60000178d4a0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:51:18.208 Df ViewBridgeAuxiliary[406:22f1] [com.apple.xpc:connection] [0x7fe2e7218cb0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[786].0x7fe2e7218cb0
+2026-12-10 07:51:18.217 Df Terminal[786:2310] [com.apple.xpc:connection] [0x6000017813b0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:51:18.217 Df ViewBridgeAuxiliary[406:22f1] [com.apple.xpc:connection] [0x7fe2e7107b90] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[786].0x7fe2e7107b90
+2026-12-10 07:53:24.873 Df UnmountAssistantAgent[821:277d] [com.apple.xpc:connection] [0x7fc7ee278af0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:53:24.877 Df ViewBridgeAuxiliary[406:2362] [com.apple.xpc:connection] [0x7fe2e670d540] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[821].0x7fe2e670d540
+2026-12-10 07:53:28.783 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:54:07.485 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:54:13.130 Df TextEdit[855:2b9f] [com.apple.xpc:connection] [0x60000383c960] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:54:13.130 Df ViewBridgeAuxiliary[406:2847] [com.apple.xpc:connection] [0x7fe2e721a410] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[855].0x7fe2e721a410
+2026-12-10 07:54:13.261 Df TextEdit[855:2b9f] [com.apple.xpc:connection] [0x600003834b40] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:54:13.262 Df ViewBridgeAuxiliary[406:2847] [com.apple.xpc:connection] [0x7fe2e670d540] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[855].0x7fe2e670d540
+2026-12-10 07:54:14.532 Df com.apple.appkit.xpc.openAndSavePanelService[857:2be0] [com.apple.xpc:connection] [0x6000028403c0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:54:14.536 Df ViewBridgeAuxiliary[406:2847] [com.apple.xpc:connection] [0x7fe2e71169b0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[857].0x7fe2e71169b0
+2026-12-10 07:54:14.699 Df QuickLookUIService[858:2bf5] [com.apple.xpc:connection] [0x600001ba80f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:54:14.704 Df ViewBridgeAuxiliary[406:2b40] [com.apple.xpc:connection] [0x7fe2e70184b0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[858].0x7fe2e70184b0
+2026-12-10 07:54:26.874 Df kmutil[877:2ce8] Looking for the auxiliary kext collection
+2026-12-10 07:54:26.874 Df kmutil[877:2ce8] Skipping auxiliary kext collection, manager settings does not contain a path to it
+2026-12-10 07:54:47.508 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:54:55.121 Df UnmountAssistantAgent[901:2ec5] [com.apple.xpc:connection] [0x7fe1eaa2dff0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:54:55.121 Df ViewBridgeAuxiliary[406:2db1] [com.apple.xpc:connection] [0x7fe2e7015a20] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[901].0x7fe2e7015a20
+2026-12-10 07:55:46.223 I  runningboardd[171:3073] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 has 1 targeting assertions. Debug log lines of their details follow.
+2026-12-10 07:55:46.223 I  runningboardd[171:3073] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 assertion details 1/1. ID:171-138-72 Explanation:"backgroundApp:406" Attributes:
+(
+    "<RBSDomainAttribute| domain:\134"com.apple.launchservicesd\134" name:\134"RoleNonUserInteractive\134" sourceEnvironment:\134"(null)\134">"
+)
+2026-12-10 07:59:03.612 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 07:59:10.018 Df TextEdit[960:38cb] [com.apple.xpc:connection] [0x600003138a50] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:59:10.018 Df ViewBridgeAuxiliary[406:358c] [com.apple.xpc:connection] [0x7fe2e7219580] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[960].0x7fe2e7219580
+2026-12-10 07:59:10.157 Df TextEdit[960:38cb] [com.apple.xpc:connection] [0x6000031393b0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:59:10.157 Df ViewBridgeAuxiliary[406:358c] [com.apple.xpc:connection] [0x7fe2e7019170] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[960].0x7fe2e7019170
+2026-12-10 07:59:11.427 Df com.apple.appkit.xpc.openAndSavePanelService[962:390d] [com.apple.xpc:connection] [0x600002184000] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:59:11.431 Df ViewBridgeAuxiliary[406:358c] [com.apple.xpc:connection] [0x7fe2e710a9f0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[962].0x7fe2e710a9f0
+2026-12-10 07:59:11.598 Df QuickLookUIService[963:3921] [com.apple.xpc:connection] [0x6000000742d0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 07:59:11.603 Df ViewBridgeAuxiliary[406:358c] [com.apple.xpc:connection] [0x7fe2e7114880] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[963].0x7fe2e7114880
+2026-12-10 08:00:30.609 Df UnmountAssistantAgent[995:3cc8] [com.apple.xpc:connection] [0x7fd110941a50] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:00:30.609 Df ViewBridgeAuxiliary[406:3acb] [com.apple.xpc:connection] [0x7fe2e7219b00] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[995].0x7fe2e7219b00
+2026-12-10 08:00:33.078 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:00:51.300 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:01:07.844 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:01:14.433 Df UnmountAssistantAgent[1012:3fc4] [com.apple.xpc:connection] [0x7fcd3a2376f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:01:14.434 Df ViewBridgeAuxiliary[406:3dd6] [com.apple.xpc:connection] [0x7fe2e72103e0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1012].0x7fe2e72103e0
+2026-12-10 08:05:31.996 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:05:37.258 Df TextEdit[1049:47e2] [com.apple.xpc:connection] [0x600002cf8780] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:05:37.258 Df ViewBridgeAuxiliary[406:40bb] [com.apple.xpc:connection] [0x7fe2e721b6a0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1049].0x7fe2e721b6a0
+2026-12-10 08:05:37.398 Df TextEdit[1049:47e2] [com.apple.xpc:connection] [0x600002cfce10] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:05:37.398 Df ViewBridgeAuxiliary[406:4782] [com.apple.xpc:connection] [0x7fe2e7114880] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1049].0x7fe2e7114880
+2026-12-10 08:05:38.662 Df com.apple.appkit.xpc.openAndSavePanelService[1051:4829] [com.apple.xpc:connection] [0x6000020d83c0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:05:38.667 Df ViewBridgeAuxiliary[406:40bb] [com.apple.xpc:connection] [0x7fe2e6710ec0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1051].0x7fe2e6710ec0
+2026-12-10 08:05:38.832 Df QuickLookUIService[1052:483d] [com.apple.xpc:connection] [0x600002c802d0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:05:38.838 Df ViewBridgeAuxiliary[406:40bb] [com.apple.xpc:connection] [0x7fe2e7014860] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1052].0x7fe2e7014860
+2026-12-10 08:05:46.225 I  runningboardd[171:470e] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 has 1 targeting assertions. Debug log lines of their details follow.
+2026-12-10 08:05:46.225 I  runningboardd[171:470e] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 assertion details 1/1. ID:171-138-72 Explanation:"backgroundApp:406" Attributes:
+(
+    "<RBSDomainAttribute| domain:\134"com.apple.launchservicesd\134" name:\134"RoleNonUserInteractive\134" sourceEnvironment:\134"(null)\134">"
+)
+2026-12-10 08:05:51.796 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:05:58.161 Df UnmountAssistantAgent[1061:4949] [com.apple.xpc:connection] [0x7fb3cd884d20] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:05:58.161 Df ViewBridgeAuxiliary[406:4890] [com.apple.xpc:connection] [0x7fe2e670d140] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1061].0x7fe2e670d140
+2026-12-10 08:06:13.989 Df kmutil[1084:4a44] Looking for the auxiliary kext collection
+2026-12-10 08:06:13.989 Df kmutil[1084:4a44] Skipping auxiliary kext collection, manager settings does not contain a path to it
+2026-12-10 08:06:14.260 Df kmutil[1088:4a4f] Looking for the auxiliary kext collection
+2026-12-10 08:06:14.260 Df kmutil[1088:4a4f] Skipping auxiliary kext collection, manager settings does not contain a path to it
+2026-12-10 08:06:37.285 Df mDNSResponder[186:4a82] [com.apple.mdns:resolver] [Q11039] Sent 35-byte query #1 to <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0xCC32 (52274), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN HTTPS?
+2026-12-10 08:06:37.285 Df mDNSResponder[186:4a82] [com.apple.mdns:resolver] [Q63349] Sent 35-byte query #1 to <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0x0BCD (3021), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN AAAA?
+2026-12-10 08:06:37.286 Df mDNSResponder[186:4a82] [com.apple.mdns:resolver] [Q52086] Sent 35-byte query #1 to <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0xBD4C (48460), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN A?
+2026-12-10 08:06:37.295 Df mDNSResponder[186:47a4] [com.apple.mdns:resolver] [Q63349] Received acceptable 171-byte response from <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0x0BCD (3021), flags: 0x8180 (R/Query, RD, RA, NoError), counts: 1/4/0/0, BBXqAUXd IN AAAA?, 3305 IN CNAME BBDbVojr, 22 IN CNAME BBuUOSAT, 105 IN CNAME BBXJHKRg, 19 IN AAAA BBmZJYFQ
+2026-12-10 08:06:37.295 Df mDNSResponder[186:47a4] [com.apple.mDNSResponder:Default] [Q63349] Handling concluded querier: BBXqAUXd AAAA IN
+2026-12-10 08:06:37.296 Df mDNSResponder[186:4a82] [com.apple.mdns:resolver] [Q52086] Received acceptable 159-byte response from <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0xBD4C (48460), flags: 0x8180 (R/Query, RD, RA, NoError), counts: 1/4/0/0, BBXqAUXd IN A?, 3476 IN CNAME BBDbVojr, 53 IN CNAME BBuUOSAT, 170 IN CNAME BBXJHKRg, 53 IN A BBNBqfsM
+2026-12-10 08:06:37.296 Df mDNSResponder[186:4b6d] [com.apple.mDNSResponder:Default] [Q52086] Handling concluded querier: BBXqAUXd A IN
+2026-12-10 08:06:38.335 Df mDNSResponder[186:4b6d] [com.apple.mdns:resolver] [Q11039] Sent 35-byte query #2 to <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0xCC32 (52274), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN HTTPS?
+2026-12-10 08:06:40.382 Df mDNSResponder[186:4a82] [com.apple.mdns:resolver] [Q11039] Sent 35-byte query #3 to <IPv4:BBbWEwdQ> over UDP via en0/4 -- id: 0xCC32 (52274), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN HTTPS?
+2026-12-10 08:06:41.408 Df mDNSResponder[186:4b6d] [com.apple.mdns:resolver] [Q11039] Sent 35-byte query #4 to <IPv4:BBbWEwdQ> over UDP via en0/4 -- id: 0xCC32 (52274), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN HTTPS?
+2026-12-10 08:06:43.460 Df mDNSResponder[186:4a82] [com.apple.mdns:resolver] [Q11039] Sent 35-byte query #5 to <IPv6:BBoWxJFM>%en0 over UDP via en0/4 -- id: 0xCC32 (52274), flags: 0x0100 (Q/Query, RD, NoError), counts: 1/0/0/0, BBXqAUXd IN HTTPS?
+2026-12-10 08:06:45.691 Df mDNSResponder[186:4b6d] [com.apple.mDNSResponder:Default] [Q11039] Handling concluded querier: BBXqAUXd HTTPS IN
+2026-12-10 08:07:07.354 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:07:42.240 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:07:54.441 Df UnmountAssistantAgent[1113:4edc] [com.apple.xpc:connection] [0x7f99240c3e40] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:07:54.441 Df ViewBridgeAuxiliary[406:4ddf] [com.apple.xpc:connection] [0x7fe2e7019270] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1113].0x7fe2e7019270
+2026-12-10 08:13:48.781 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:13:54.874 Df TextEdit[1149:5963] [com.apple.xpc:connection] [0x600003c8c690] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:13:54.874 Df ViewBridgeAuxiliary[406:4fc7] [com.apple.xpc:connection] [0x7fe2e70178c0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1149].0x7fe2e70178c0
+2026-12-10 08:13:55.002 Df TextEdit[1149:5963] [com.apple.xpc:connection] [0x600003c891d0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:13:55.003 Df ViewBridgeAuxiliary[406:5909] [com.apple.xpc:connection] [0x7fe2e67113b0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1149].0x7fe2e67113b0
+2026-12-10 08:13:57.398 Df com.apple.appkit.xpc.openAndSavePanelService[1151:59b2] [com.apple.xpc:connection] [0x6000001c40f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:13:57.402 Df ViewBridgeAuxiliary[406:4fc7] [com.apple.xpc:connection] [0x7fe2e721a030] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1151].0x7fe2e721a030
+2026-12-10 08:13:57.565 Df QuickLookUIService[1152:59c5] [com.apple.xpc:connection] [0x6000034ac0f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:13:57.571 Df ViewBridgeAuxiliary[406:5909] [com.apple.xpc:connection] [0x7fe2e721b570] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1152].0x7fe2e721b570
+2026-12-10 08:14:41.044 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:14:51.913 Df UnmountAssistantAgent[1185:5ca8] [com.apple.xpc:connection] [0x7febd40537d0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:14:51.913 Df ViewBridgeAuxiliary[406:5c4b] [com.apple.xpc:connection] [0x7fe2e7118960] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1185].0x7fe2e7118960
+2026-12-10 08:15:46.227 Df runningboardd[171:5d6c] [com.apple.runningboard:process] Periodic Run States <RBProcessState| identity:xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 role:NonUserInteractive gpuRole:None coalitionLevel:100 explicitJetsamBand:0 memoryLimit:Inactive(Default) flags:60 guaranteedRunning:NO legacyFinishTaskReason:0 primitiveAssertions:[
+	<RBSProcessAssertionInfo| type:2 reason:20249 name:"Domain" domain:"com.apple.launchservicesd:RoleNonUserInteractive" expl:"backgroundApp:406">
+	]>
+2026-12-10 08:15:46.227 I  runningboardd[171:5e90] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 has 1 targeting assertions. Debug log lines of their details follow.
+2026-12-10 08:15:46.227 I  runningboardd[171:5e90] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 assertion details 1/1. ID:171-138-72 Explanation:"backgroundApp:406" Attributes:
+(
+    "<RBSDomainAttribute| domain:\134"com.apple.launchservicesd\134" name:\134"RoleNonUserInteractive\134" sourceEnvironment:\134"(null)\134">"
+)
+2026-12-10 08:21:33.445 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:21:38.146 Df TextEdit[1254:6912] [com.apple.xpc:connection] [0x600002ed03c0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:21:38.146 Df ViewBridgeAuxiliary[406:68a6] [com.apple.xpc:connection] [0x7fe2e7219d40] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1254].0x7fe2e7219d40
+2026-12-10 08:21:38.284 Df TextEdit[1254:6912] [com.apple.xpc:connection] [0x600002ed0960] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:21:38.284 Df ViewBridgeAuxiliary[406:5d68] [com.apple.xpc:connection] [0x7fe2e7219d40] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1254].0x7fe2e7219d40
+2026-12-10 08:21:40.144 Df com.apple.appkit.xpc.openAndSavePanelService[1256:6984] [com.apple.xpc:connection] [0x6000012080f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:21:40.149 Df ViewBridgeAuxiliary[406:68a6] [com.apple.xpc:connection] [0x7fe2e7017ce0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1256].0x7fe2e7017ce0
+2026-12-10 08:21:40.314 Df QuickLookUIService[1257:6995] [com.apple.xpc:connection] [0x600001a54000] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:21:40.320 Df ViewBridgeAuxiliary[406:68a6] [com.apple.xpc:connection] [0x7fe2e710a720] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1257].0x7fe2e710a720
+2026-12-10 08:22:16.847 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:22:25.118 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:25:01.975 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:25:13.761 Df UnmountAssistantAgent[1298:707e] [com.apple.xpc:connection] [0x7fa303171300] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:25:13.762 Df ViewBridgeAuxiliary[406:6d12] [com.apple.xpc:connection] [0x7fe2e7219d40] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1298].0x7fe2e7219d40
+2026-12-10 08:25:58.650 I  runningboardd[171:7291] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 has 1 targeting assertions. Debug log lines of their details follow.
+2026-12-10 08:25:58.650 I  runningboardd[171:7291] [com.apple.runningboard:assertion] xpcservice<com.apple.ViewBridgeAuxiliary(no host)(501)>{vt hash: 0}:406 assertion details 1/1. ID:171-138-72 Explanation:"backgroundApp:406" Attributes:
+(
+    "<RBSDomainAttribute| domain:\134"com.apple.launchservicesd\134" name:\134"RoleNonUserInteractive\134" sourceEnvironment:\134"(null)\134">"
+)
+2026-12-10 08:26:06.579 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:26:14.673 Df TextEdit[1311:7391] [com.apple.xpc:connection] [0x600001d94f00] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:26:14.673 Df ViewBridgeAuxiliary[406:731d] [com.apple.xpc:connection] [0x7fe2e710a720] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1311].0x7fe2e710a720
+2026-12-10 08:26:14.813 Df TextEdit[1311:7391] [com.apple.xpc:connection] [0x600001d98ff0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:26:14.813 Df ViewBridgeAuxiliary[406:731d] [com.apple.xpc:connection] [0x7fe2e7017ce0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1311].0x7fe2e7017ce0
+2026-12-10 08:26:21.902 Df com.apple.appkit.xpc.openAndSavePanelService[1315:7436] [com.apple.xpc:connection] [0x600001b680f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:26:21.907 Df ViewBridgeAuxiliary[406:7169] [com.apple.xpc:connection] [0x7fe2e7017ce0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1315].0x7fe2e7017ce0
+2026-12-10 08:26:22.070 Df QuickLookUIService[1316:7457] [com.apple.xpc:connection] [0x600002ba44b0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:26:22.075 Df ViewBridgeAuxiliary[406:7169] [com.apple.xpc:connection] [0x7fe2e6710500] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1316].0x7fe2e6710500
+2026-12-10 08:26:32.732 Df CoreServicesUIAgent[363:960] [com.apple.xpc:connection] [0x600001f70b40] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:26:32.732 Df ViewBridgeAuxiliary[406:74bd] [com.apple.xpc:connection] [0x7fe2e7015610] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[363].0x7fe2e7015610
+2026-12-10 08:27:01.989 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:27:12.881 Df UnmountAssistantAgent[1341:7701] [com.apple.xpc:connection] [0x7fa4411141c0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:27:12.882 Df ViewBridgeAuxiliary[406:762e] [com.apple.xpc:connection] [0x7fe2e7115b50] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1341].0x7fe2e7115b50
+2026-12-10 08:33:12.885 Df mDNSResponder[186:45c] [com.apple.mDNSResponder:State] ConfigResolvers -- scope type: Unscoped, resolver[6]: {domain: <mask.hash: 'ak0Sxp6OzOauxsaoxdPlNQ=='>, name server count: 0}
+2026-12-10 08:33:17.883 Df TextEdit[1377:8177] [com.apple.xpc:connection] [0x600002fdca50] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:33:17.883 Df ViewBridgeAuxiliary[406:77dc] [com.apple.xpc:connection] [0x7fe2e6710500] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1377].0x7fe2e6710500
+2026-12-10 08:33:18.033 Df TextEdit[1377:8177] [com.apple.xpc:connection] [0x600002fdcd20] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:33:18.033 Df ViewBridgeAuxiliary[406:8125] [com.apple.xpc:connection] [0x7fe2e7014b80] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1377].0x7fe2e7014b80
+2026-12-10 08:33:19.366 Df com.apple.appkit.xpc.openAndSavePanelService[1379:81c5] [com.apple.xpc:connection] [0x600001e480f0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:33:19.370 Df ViewBridgeAuxiliary[406:8125] [com.apple.xpc:connection] [0x7fe2e721bcc0] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1379].0x7fe2e721bcc0
+2026-12-10 08:33:19.541 Df QuickLookUIService[1380:81d8] [com.apple.xpc:connection] [0x6000034e4000] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-10 08:33:19.547 Df ViewBridgeAuxiliary[406:77dc] [com.apple.xpc:connection] [0x7fe2e721a350] activating connection: mach=false listener=false peer=true name=com.apple.ViewBridgeAuxiliary.peer[1380].0x7fe2e721a350
+
+========== 4. CURRENT DISPLAY STATUS ==========
+2026-12-10 08:36:14.589 system_profiler[1416:35081] Device PreExisted [000000010000042b] Intel(R) UHD Graphics 630
+Graphics/Displays:
+
+    Intel UHD Graphics 630:
+
+      Chipset Model: Intel UHD Graphics 630
+      Type: GPU
+      Bus: Built-In
+      Slot: Internal@0,2,0
+      VRAM (Dynamic, Max): 1536 MB
+      Vendor: Intel
+      Device ID: 0x3e9b
+      Revision ID: 0x0000
+      Metal Support: Metal 3
+      Displays:
+        T3252U:
+          Resolution: 2560 x 1440 (QHD/WQHD - Wide Quad High Definition)
+          UI Looks like: 1280 x 720 @ 59.00Hz
+          Framebuffer Depth: 30-Bit Color (ARGB2101010)
+          Display Serial Number: 1
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Rotation: Supported
+          Connection Type: Thunderbolt/DisplayPort
+
+
+========== CHECK COMPLETE ==========
+Log file: /Users/bird/Desktop/DP_LAST_CHECK_20261210_083329.txt
